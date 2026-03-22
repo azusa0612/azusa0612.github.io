@@ -1,0 +1,15 @@
+math:
+  label: Math
+  description: Mathematics notes and essays
+
+cs:
+  label: CS
+  description: Computer science notes and essays
+
+proof:
+  label: Proof
+  description: Proofs, proof ideas, and proof style
+
+reading:
+  label: Reading
+  description: Reading notes and responses
