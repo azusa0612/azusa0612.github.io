@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>https://azusa0612.github.io/blog/</id>
+    <title>Azusa Notes Blog</title>
+    <updated>2026-03-27T00:00:00.000Z</updated>
+    <generator>https://github.com/jpmonette/feed</generator>
+    <link rel="alternate" href="https://azusa0612.github.io/blog/"/>
+    <subtitle>Azusa Notes Blog</subtitle>
+    <icon>https://azusa0612.github.io/img/favicon.ico</icon>
+    <entry>
+        <title type="html"><![CDATA[线性代数]]></title>
+        <id>https://azusa0612.github.io/blog/2026/03/27/线性代数/</id>
+        <link href="https://azusa0612.github.io/blog/2026/03/27/线性代数/"/>
+        <updated>2026-03-27T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[从"说文解字"出发，介绍线性代数的基本概念——线性与代数。]]></summary>
+        <content type="html"><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="线性代数">线性代数<a href="https://azusa0612.github.io/blog/2026/03/27/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0/#%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0" class="hash-link" aria-label="Direct link to 线性代数" title="Direct link to 线性代数" translate="no">​</a></h2>
+<hr>
+<p>最低前置知识需求：</p>
+<ol>
+<li class="">集合语言</li>
+<li class="">量词逻辑</li>
+<li class="">基础代数运算</li>
+<li class="">函数概念</li>
+</ol>
+<hr>
+<p>我不打算在这里赘述线性代数的重要性，但是为了让读者对于其有一个先行的印象，<strong>线性代数</strong>这个词汇本身有被详细解释的必要。让我们先看一个常见的概括：</p>
+<blockquote>
+<p>线性代数是对于有限维向量空间上线性映射的研究</p>
+</blockquote>
+<p>这个说法固然是自然且有力的，但是对于大部分没有学习过线性代数的人来说，不认识的术语的堆叠显然是无法构成有效的解释的。所以在这里，我打算进行一次"说文解字"式的解释，让我们把这个词汇先拆开来看：</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="线性">线性<a href="https://azusa0612.github.io/blog/2026/03/27/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0/#%E7%BA%BF%E6%80%A7" class="hash-link" aria-label="Direct link to 线性" title="Direct link to 线性" translate="no">​</a></h3>
+<p>​	正同它的名字一样，我们不妨试着从直线出发，试图提取它的某些性质。令<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>∈</mo><mi mathvariant="double-struck">R</mi></mrow><annotation encoding="application/x-tex">k\in \mathbb{R}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7335em;vertical-align:-0.0391em"></span><span class="mord mathnormal" style="margin-right:0.03148em">k</span><span class="mspace" style="margin-right:0.2778em"></span><span class="mrel">∈</span><span class="mspace" style="margin-right:0.2778em"></span></span><span class="base"><span class="strut" style="height:0.6889em"></span><span class="mord mathbb">R</span></span></span></span> ，考虑函数<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo><mo>=</mo><mi>k</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">f(x)=kx</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em"></span><span class="mord mathnormal" style="margin-right:0.10764em">f</span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em"></span></span><span class="base"><span class="strut" style="height:0.6944em"></span><span class="mord mathnormal" style="margin-right:0.03148em">k</span><span class="mord mathnormal">x</span></span></span></span>，这个函数的图像是一条在二维平面上经过原点的直线，当<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi></mrow><annotation encoding="application/x-tex">k</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em"></span><span class="mord mathnormal" style="margin-right:0.03148em">k</span></span></span></span>变化时，这些构成一族经过原点的直线。但当我们试着从这么多对象中寻找一些共性时，难免会感受到某种茫然，因此我们有必要回退一步，回到一个更基本的问题，我们为什么需要定义线性？</p>
+<p>​	把一个复杂问题拆解成足够简单的子问题，解决后再组合起来，这是一种非常常用的解决数学问题的方法，而我们需要一个性质，来保证只要满足它的条件，我们就可以用一种简单可控的规则来合法的拆解与组合，这种性质我们就称之为线性，我们将线性叙述如下:</p>
+<span class="katex-error" title="ParseError: KaTeX parse error: Unexpected character: '\' at position 53: …a f(v) \ \ \ \ \̲" style="color:#cc0000">f(u+v)=f(u)+f(v)\\f(\lambda v)=\lambda f(v) \ \ \ \ \</span>
+<p>而在最简单的一元情形中，满足这两条规则的就是形如<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo><mo>=</mo><mi>k</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">f(x)=k x</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em"></span><span class="mord mathnormal" style="margin-right:0.10764em">f</span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em"></span></span><span class="base"><span class="strut" style="height:0.6944em"></span><span class="mord mathnormal" style="margin-right:0.03148em">k</span><span class="mord mathnormal">x</span></span></span></span>的函数，而它们的图像正是经过原点的直线。</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="代数">代数<a href="https://azusa0612.github.io/blog/2026/03/27/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0/#%E4%BB%A3%E6%95%B0" class="hash-link" aria-label="Direct link to 代数" title="Direct link to 代数" translate="no">​</a></h3>
+<p>​	这个词意味着，我们主要通过对象上的运算及其法则来研究对象，而不是首先通过其几何外观来研究对象。</p>
+<p>现在，让我们把这两个词的解释放在一起，我们要在线性代数这个领域处理什么就显而易见了：我们要通过研究对象间的运算及其法则来刻画线性。</p>
+<p>而在下一节中，我们将正式定义我们将研究的对象。</p>]]></content>
+        <author>
+            <name>Azusa</name>
+        </author>
+        <category label="线性代数" term="线性代数"/>
+        <category label="数学" term="数学"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Hello, world!]]></title>
+        <id>https://azusa0612.github.io/blog/helloWorld/</id>
+        <link href="https://azusa0612.github.io/blog/helloWorld/"/>
+        <updated>2026-03-22T14:46:00.591Z</updated>
+        <summary type="html"><![CDATA[我的第一篇 Docusaurus 博客文章。]]></summary>
+        <content type="html"><![CDATA[<p>这是我的第一篇文章。</p>
+<p>它现在没有很复杂的内容，主要目的是把“写文章 -&gt; 本地预览 -&gt; 发布上线”这整条流程跑通。</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="为什么先写这么简单">为什么先写这么简单<a href="https://azusa0612.github.io/blog/helloWorld/#%E4%B8%BA%E4%BB%80%E4%B9%88%E5%85%88%E5%86%99%E8%BF%99%E4%B9%88%E7%AE%80%E5%8D%95" class="hash-link" aria-label="Direct link to 为什么先写这么简单" title="Direct link to 为什么先写这么简单" translate="no">​</a></h2>
+<p>因为现在最重要的不是文章本身，而是把整个工作流走顺。</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="一点数学测试">一点数学测试<a href="https://azusa0612.github.io/blog/helloWorld/#%E4%B8%80%E7%82%B9%E6%95%B0%E5%AD%A6%E6%B5%8B%E8%AF%95" class="hash-link" aria-label="Direct link to 一点数学测试" title="Direct link to 一点数学测试" translate="no">​</a></h2>
+<p>这是一个行内公式：<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>:</mo><mi>V</mi><mo>→</mo><mi>W</mi></mrow><annotation encoding="application/x-tex">T: V \to W</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em"></span><span class="mord mathnormal" style="margin-right:0.13889em">T</span><span class="mspace" style="margin-right:0.2778em"></span><span class="mrel">:</span><span class="mspace" style="margin-right:0.2778em"></span></span><span class="base"><span class="strut" style="height:0.6833em"></span><span class="mord mathnormal" style="margin-right:0.22222em">V</span><span class="mspace" style="margin-right:0.2778em"></span><span class="mrel">→</span><span class="mspace" style="margin-right:0.2778em"></span></span><span class="base"><span class="strut" style="height:0.6833em"></span><span class="mord mathnormal" style="margin-right:0.13889em">W</span></span></span></span>。</p>
+<p>这是一个展示公式：</p>
+<span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>f</mi><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">f(x) = x^2 + 1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em"></span><span class="mord mathnormal" style="margin-right:0.10764em">f</span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em"></span></span><span class="base"><span class="strut" style="height:0.9474em;vertical-align:-0.0833em"></span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8641em"><span style="top:-3.113em;margin-right:0.05em"><span class="pstrut" style="height:2.7em"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em"></span></span><span class="base"><span class="strut" style="height:0.6444em"></span><span class="mord">1</span></span></span></span></span>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="结尾">结尾<a href="https://azusa0612.github.io/blog/helloWorld/#%E7%BB%93%E5%B0%BE" class="hash-link" aria-label="Direct link to 结尾" title="Direct link to 结尾" translate="no">​</a></h2>
+<p>Hello, world.</p>]]></content>
+        <author>
+            <name>Azusa</name>
+        </author>
+        <category label="Math" term="Math"/>
+        <category label="Reading" term="Reading"/>
+    </entry>
+</feed>

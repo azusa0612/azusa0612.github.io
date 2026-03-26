@@ -1,0 +1,12 @@
+{
+  "type": "mdx",
+  "permalink": "/markdown-page",
+  "source": "@site/src/pages/markdown-page.md",
+  "title": "Markdown page example",
+  "description": "You don't need React to write simple standalone pages.",
+  "frontMatter": {
+    "title": "Markdown page example"
+  },
+  "editUrl": "https://github.com/azusa0612/azusa0612.github.io/edit/main/src/pages/markdown-page.md",
+  "unlisted": false
+}

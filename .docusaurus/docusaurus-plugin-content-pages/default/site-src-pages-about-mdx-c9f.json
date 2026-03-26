@@ -1,0 +1,13 @@
+{
+  "type": "mdx",
+  "permalink": "/about",
+  "source": "@site/src/pages/about.mdx",
+  "title": "About",
+  "description": "About this site",
+  "frontMatter": {
+    "title": "About",
+    "description": "About this site"
+  },
+  "editUrl": "https://github.com/azusa0612/azusa0612.github.io/edit/main/src/pages/about.mdx",
+  "unlisted": false
+}
