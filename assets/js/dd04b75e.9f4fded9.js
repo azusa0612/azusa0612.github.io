@@ -1,1 +1,0 @@
-"use strict";(globalThis.webpackChunkmy_site=globalThis.webpackChunkmy_site||[]).push([[672],{3024(s){s.exports=JSON.parse('{"authors":[{"name":"Azusa","page":null,"socials":{"github":"https://github.com/azusa0612"},"key":"azusa","count":2}]}')}}]);
